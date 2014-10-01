@@ -1,0 +1,1 @@
+[![Support via Gratipay](https://cdn.rawgit.com/captn3m0/gratipay-badge/master/dist/gratipay.png)](https://www.gratipay.com/captn3m0/)
