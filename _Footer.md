@@ -1,0 +1,1 @@
+All content in this wiki is licenced under the [MIT Licence](http://nemo.mit-license.org/).
