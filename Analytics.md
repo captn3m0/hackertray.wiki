@@ -1,3 +1,5 @@
+This page is historical in nature and documents features in prior releases (before 4.0.0). The 4.0.0 release removed all analytics.
+
 To help improve the project and learn how its being used, I've added Analytics in hackertray. The `--dnt` switch disables all analytics so that you can opt-out if desired. All data is collected anonymously, with no machine id or user-identifying information being sent back.
 
 You can take a look at `hackertray/analytics.py` file for the tracking code itself.
